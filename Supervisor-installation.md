@@ -31,3 +31,13 @@ tail -f /var/log/long.out.log
 
 
 To enter the interactive mode, start **supervisorctl** with no arguments
+
+To start in a simple manner, we can start, stop and restart a program with the associated commands followed by the program name:
+
+    supervisor> stop worker
+    worker: stopped
+    supervisor> start worker
+    worker: started
+    supervisor> restart worker
+    worker: stopped
+    worker: started
