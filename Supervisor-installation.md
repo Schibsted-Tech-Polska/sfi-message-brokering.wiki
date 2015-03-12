@@ -20,3 +20,7 @@ The program configuration files for Supervisor programs are found in the **/etc/
 Once the configuration file is created, let's inform Supervisor about new configuration by typing: 
 
 `supervisorctl reread`
+
+Followed by telling it to make any changes with:
+
+`supervisorctl update`
