@@ -8,7 +8,7 @@
 
 New programs are given to Supervisor through configuration files
 
-The program configuration files for Supervisor programs are found in the /etc/supervisor/conf.d directory, normally with one program per file and a .conf extension. A simple configuration for our script, saved at /etc/supervisor/conf.d/long_script.conf, would look like so:
+The program configuration files for Supervisor programs are found in the **/etc/supervisor/conf.d** directory, normally with one program per file and a .conf extension. A simple configuration for our script, saved at **/etc/supervisor/conf.d/long_script.conf**, would look like so:
 
     [program:worker]
     command=(path to php interpretter e.g: /usr/local/bin/php) (path to your script)
