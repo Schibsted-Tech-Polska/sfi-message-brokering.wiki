@@ -13,7 +13,7 @@
 
 * 3. **stop/start server**
 
-`sudo invoke-rc.d rabbitmq-server stop/start/etc.`
+`sudo invoke-rc.d rabbitmq-server [stop/start]`
 
 * 4. **Enable management plugin**
 
