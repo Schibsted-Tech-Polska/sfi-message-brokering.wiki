@@ -1,5 +1,7 @@
 ## Supervisor installation
 
+[http://supervisord.org/](Docs)
+
 * 1. **Install supervisor package**
 
 `sudo apt-get install supervisor`
