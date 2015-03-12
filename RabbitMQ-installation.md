@@ -7,6 +7,7 @@
 * 2. **To avoid warnings about unsigned packages, add public key to your trusted key list using apt-key(8):**
 
 `wget https://www.rabbitmq.com/rabbitmq-signing-key-public.asc`
+
 `sudo apt-key add rabbitmq-signing-key-public.asc`
 
 * 3. **stop/start server**
