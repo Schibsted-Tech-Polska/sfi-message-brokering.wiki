@@ -24,3 +24,10 @@ Once the configuration file is created, let's inform Supervisor about new config
 Followed by telling it to make any changes with:
 
 `supervisorctl update`
+
+We can check if worker is running by looking at the output log file defined in worker configuration:
+
+tail -f /var/log/long.out.log
+
+
+To enter the interactive mode, start **supervisorctl** with no arguments
