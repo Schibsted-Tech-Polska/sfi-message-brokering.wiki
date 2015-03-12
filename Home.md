@@ -14,3 +14,9 @@ sudo apt-key add rabbitmq-signing-key-public.asc
 * 3. **stop/start server**
 
 sudo invoke-rc.d rabbitmq-server stop/start/etc.
+
+### Enable management plugin
+
+* rabbitmq-plugins enable rabbitmq_management
+
+In order to manage your rabbitmq go to [http://localhost:15672](http://localhost:15672) in your browser
