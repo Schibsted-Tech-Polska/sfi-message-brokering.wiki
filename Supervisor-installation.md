@@ -60,4 +60,4 @@ Once the configuration file is updated run:
 
 `sudo supervisorctl reread`
 
-Go to [127.0.0.1:9002](127.0.0.1:9002) and log into supervisor status panel
+Go to [http://127.0.0.1:9002](http://127.0.0.1:9002) and log into supervisor status panel
