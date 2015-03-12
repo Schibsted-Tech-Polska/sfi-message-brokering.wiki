@@ -41,3 +41,16 @@ To start in a simple manner, we can start, stop and restart a program with the a
     supervisor> restart worker
     worker: stopped
     worker: started
+
+
+### Enabling GUI 
+
+Add below configuration to supervisord's global configuration file in /etc/supervisor/supervisord.conf
+
+    [unix_http_server]
+    file=/tmp/supervisor.sock   ; (the path to the socket file)
+
+    [inet_http_server]         ; inet (TCP) server disabled by default
+    port=127.0.0.1:9002       ; (ip_address:port specifier, *:port for all iface)
+    username=user              ; (default is no username (open server))
+    password=123               ; (default is no password (open server))
