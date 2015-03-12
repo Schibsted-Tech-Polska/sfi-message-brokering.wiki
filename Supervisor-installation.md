@@ -2,7 +2,7 @@
 
 * 1. **Install supervisor package**
 
-`apt-get install supervisor`
+`sudo apt-get install supervisor`
 
 * 2. **Adding workers**
 
@@ -19,7 +19,7 @@ The program configuration files for Supervisor programs are found in the **/etc/
 
 Once the configuration file is created, let's inform Supervisor about new configuration by typing: 
 
-`supervisorctl reread`
+`sudo supervisorctl reread`
 
 Followed by telling it to make any changes with:
 
@@ -54,3 +54,8 @@ Add below configuration to supervisord's global configuration file in /etc/super
     port=127.0.0.1:9002       ; (ip_address:port specifier, *:port for all iface)
     username=user              ; (default is no username (open server))
     password=123               ; (default is no password (open server))
+
+
+Once the configuration file is updated run: 
+
+`sudo supervisorctl reread`
