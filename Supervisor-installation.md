@@ -16,3 +16,7 @@ The program configuration files for Supervisor programs are found in the **/etc/
     autorestart=true
     stderr_logfile=/var/log/long.err.log
     stdout_logfile=/var/log/long.out.log
+
+Once the configuration file is created, let's inform Supervisor about new configuration by typing: 
+
+`supervisorctl reread`
