@@ -9,6 +9,7 @@
 `wget https://www.rabbitmq.com/rabbitmq-signing-key-public.asc`
 
 `sudo apt-key add rabbitmq-signing-key-public.asc`
+
 `sudo apt-get install rabbitmq-server`
 * 3. **stop/start server**
 
