@@ -1,0 +1,16 @@
+# Welcome to the sfi-message-brokering wiki!
+
+## RabbitMQ Server installation
+
+* 1. **Add the below line to your /etc/apt/sources.list**
+
+`deb http://www.rabbitmq.com/debian/ testing main`
+
+* 2. **To avoid warnings about unsigned packages, add public key to your trusted key list using apt-key(8):**
+
+wget https://www.rabbitmq.com/rabbitmq-signing-key-public.asc
+sudo apt-key add rabbitmq-signing-key-public.asc
+
+* 3. **stop/start server**
+
+sudo invoke-rc.d rabbitmq-server stop/start/etc.
