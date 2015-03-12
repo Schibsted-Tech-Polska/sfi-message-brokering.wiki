@@ -15,6 +15,6 @@
 
 * 4. **Enable management plugin**
 
-`rabbitmq-plugins enable rabbitmq_management`
+`sudo rabbitmq-plugins enable rabbitmq_management`
 
 In order to manage your rabbitmq go to [http://localhost:15672](http://localhost:15672) in your browser
